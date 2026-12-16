@@ -1,0 +1,1 @@
+streamlit\npillow\nnumpy\n
